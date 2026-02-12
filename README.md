@@ -35,9 +35,6 @@ To keep the app secure, the following are stored in a hidden `.env` file:
 * `EMAIL_USER` / `EMAIL_PASS`: Credentials for the automated mailing system.
 
 
-
----
-
 ## How to Test
 1. **Register:** Use Thunder Client to POST to `/api/auth/register`.
 2. **Verify:** Check your email and click the verification link (or manually hit the endpoint with the token).

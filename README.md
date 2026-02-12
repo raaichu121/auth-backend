@@ -1,8 +1,8 @@
-# 🛡️ Full-Stack Authentication System (Node.js & MongoDB)
+# Full-Stack Authentication System (Node.js & MongoDB)
 
 A production-ready backend authentication system featuring email verification, password hashing, and secure session management.
 
-## 🚀 Features & Line-by-Line Logic
+## Features & Line-by-Line Logic
 
 ### 1. Data Modeling (`models/User.js`)
 * **Strict Schema:** Defines the "Blueprint" for user data, ensuring every account has a valid email and password.
@@ -22,13 +22,13 @@ A production-ready backend authentication system featuring email verification, p
 ### 4. Traffic Control (`routes/authRoutes.js`)
 * **MVC Mapping:** Maps clean API endpoints (like `/api/auth/register`) to their respective controller functions to keep the code organized and scalable.
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Backend:** Node.js, Express.js
 * **Database:** MongoDB Atlas (Cloud)
 * **Security:** Bcrypt.js (Hashing), JSON Web Tokens (Authentication)
 * **Email:** Nodemailer
 
-## ⚙️ Environment Variables (.env)
+## Environment Variables (.env)
 To keep the app secure, the following are stored in a hidden `.env` file:
 * `MONGO_URI`: Cloud database credentials.
 * `JWT_SECRET`: The private key used to sign session tokens.
@@ -38,7 +38,7 @@ To keep the app secure, the following are stored in a hidden `.env` file:
 
 ---
 
-## 🧪 How to Test
+## How to Test
 1. **Register:** Use Thunder Client to POST to `/api/auth/register`.
 2. **Verify:** Check your email and click the verification link (or manually hit the endpoint with the token).
 3. **Login:** POST credentials to `/api/auth/login` to receive your JWT access token.
